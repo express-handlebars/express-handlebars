@@ -1,3 +1,16 @@
+# [10.0.0](https://github.com/express-handlebars/express-handlebars/compare/v9.0.6...v10.0.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency glob to v15 ([#1327](https://github.com/express-handlebars/express-handlebars/issues/1327)) ([f42c12e](https://github.com/express-handlebars/express-handlebars/commit/f42c12eae1a88d95a798e4a3d0d76df8c279cb77))
+* **deps:** update node.js to v26 ([#1311](https://github.com/express-handlebars/express-handlebars/issues/1311)) ([2ffd7df](https://github.com/express-handlebars/express-handlebars/commit/2ffd7df2704efb67ec9889d5d703f15da403d0f4))
+
+
+### BREAKING CHANGES
+
+* **deps:** minimum node version 26
+
 ## [9.0.6](https://github.com/express-handlebars/express-handlebars/compare/v9.0.5...v9.0.6) (2026-11-13)
 
 
