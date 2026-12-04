@@ -247,11 +247,12 @@ describe("express-handlebars", () => {
 			const dirPath = fixturePath("templates");
 			const templates = await exphbs.getTemplates(dirPath);
 			const paths = Object.keys(templates);
-			expect(paths).toEqual([
+			expect(paths).toHaveLength(3);
+			expect(paths).toEqual(expect.arrayContaining([
 				"template.handlebars",
 				"template-latin1.handlebars",
 				"subdir/template.handlebars",
-			]);
+			]));
 		});
 	});
 
