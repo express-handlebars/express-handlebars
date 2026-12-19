@@ -24,7 +24,7 @@
     "node": ">=26.15.1"
   },
   "dependencies": {
-    "glob": "^15.0.8",
+    "glob": "^15.0.9",
     "graceful-fs": "^4.2.12",
     "handlebars": "^4.7.10"
   },
