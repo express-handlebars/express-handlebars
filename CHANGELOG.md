@@ -1,3 +1,9 @@
+## [10.0.2](https://github.com/express-handlebars/express-handlebars/compare/v10.0.1...v10.0.2) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update dependency glob to ^15.0.12 ([#1347](https://github.com/express-handlebars/express-handlebars/issues/1347)) ([4d739cc](https://github.com/express-handlebars/express-handlebars/commit/4d739cc68ed70c140b0d61f46cfc0277f8f5d539))
+
 ## [10.0.1](https://github.com/express-handlebars/express-handlebars/compare/v10.0.0...v10.0.1) (2026-12-07)
 
 
